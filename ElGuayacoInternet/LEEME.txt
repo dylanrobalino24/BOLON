@@ -1,0 +1,11 @@
+EL GUAYACO INTERNET — versión piloto
+1. Descomprime y sube todos los archivos (incluidas las carpetas public y tests) a la raíz de un repositorio PRIVADO en GitHub.
+2. En Railway crea un servicio desde ese repositorio. Usa una sola réplica y desactiva el modo de suspensión si está activo.
+3. En Networking genera un dominio público HTTPS. Se usa RAILWAY_PUBLIC_DOMAIN automáticamente. Si no aparece, define GUAYACO_DOMAIN con el dominio sin https://.
+4. Adjunta un volumen persistente al servicio con ruta /data. Se usa RAILWAY_VOLUME_MOUNT_PATH automáticamente. No ejecutes sin volumen.
+5. En Variables configura ADMIN_PASSWORD: una contraseña exclusiva aleatoria larga (14 a 128 caracteres), sin subirla al repositorio. No compartas capturas con la clave.
+6. Aplica los cambios y despliega. Dockerfile usa Node 24. Healthcheck opcional /health. Abre la dirección HTTPS. Elige Entrar como administrador e introduce tu contraseña.
+7. En los celulares de las trabajadoras, abrir el mismo enlace, escribir su nombre y pedir acceso. Desde Dispositivos, compara los códigos y aprueba el rol correcto. Se guarda el acceso en ese navegador; no necesita ChatGPT, GitHub o Railway.
+8. Prueba una mesa con pedidos mixtos, envases, cobro y revocación antes de usar ventas reales. Reinicia el servicio y comprueba que las cuentas y permisos se conservan. Programa copias del volumen y exporta las ventas desde Dispositivos.
+9. Usa solamente datos ficticios en facturas demo. No hay autorización SRI. Impresión manual mediante diálogo del navegador.
+LIMITACIONES: requiere conexión a internet; no acepta pedidos desconectado. No tiene cola sin conexión ni impresión automática. Tras un fallo al enviar, revisa la cuenta antes de reintentar. El sondeo sincroniza aproximadamente cada 2.5 s. Los datos de la versión local no se migran automáticamente; el volumen inicia vacío.
